@@ -1,0 +1,8 @@
+{
+  "name": "Khatm Studio",
+  "description": "Precision trilingual Node.js studio for applying customizable stamp images with opacity and exact placement to images and PDF documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
